@@ -17,6 +17,7 @@ I build data analysis and machine learning projects, from exploratory analysis a
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Olist E-Commerce Analytics](https://github.com/zaid2109/olist-ecommerce-analytics) | SQL case study on about 100k orders: revenue growth, cohort retention, RFM segments and delivery impact on reviews, with a Power BI dashboard | SQL, Python, Power BI |
 | [Inflation Rate Prediction](https://github.com/zaid2109/Inflation-Rate-Prediction) | Forecasts US CPI inflation with Ridge, ARIMA, XGBoost, LSTM and a stacking ensemble; walk-forward validation; FastAPI and Streamlit | Python, MLflow, FastAPI, Streamlit |
 | [E-Commerce Consumer Dashboard (EcoDash)](https://github.com/zaid2109/ecommerce-consumer-dashboard) | Analytics dashboard for uploaded datasets with queue-backed ingestion, JWT auth and RBAC | Next.js, TypeScript, Prisma, PostgreSQL |
 | [Customer Churn Dashboard](https://github.com/zaid2109/Customer_Churn_Dashboard) | Telecom churn analysis and prediction models to identify customers at risk of leaving | Python, Scikit-learn |
