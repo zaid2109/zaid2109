@@ -21,7 +21,5 @@ I build data analysis and machine learning projects, from exploratory analysis a
 | [E-Commerce Consumer Dashboard (EcoDash)](https://github.com/zaid2109/ecommerce-consumer-dashboard) | Analytics dashboard for uploaded datasets with queue-backed ingestion, JWT auth and RBAC | Next.js, TypeScript, Prisma, PostgreSQL |
 | [Customer Churn Dashboard](https://github.com/zaid2109/Customer_Churn_Dashboard) | Telecom churn analysis and prediction models to identify customers at risk of leaving | Python, Scikit-learn |
 | [Used Car Price Prediction](https://github.com/zaid2109/CarPrice_Prediction) | Random Forest price model (R2 0.967) with single and batch prediction | Python, Scikit-learn |
-| [Unemployment Analysis (India)](https://github.com/zaid2109/Unemployment_Analysis) | COVID-19 impact on unemployment across Indian states, with policy recommendations | Python, Pandas, Matplotlib, Seaborn |
-| [Iris Classification](https://github.com/zaid2109/Iris_Classification) | Compares four classifiers on the Iris dataset | Python, Scikit-learn |
 | [NER Model](https://github.com/zaid2109/NER_MODEL) | Named entity recognition GUI with WordNet synonyms and antonyms | Python, spaCy, NLTK, Tkinter |
 | [BMI Calculator](https://github.com/zaid2109/BMI_CALCULATOR) | BMI calculator and tracker with a trend graph | Python, Tkinter, Matplotlib |
